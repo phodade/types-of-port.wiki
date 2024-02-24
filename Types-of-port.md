@@ -3,7 +3,7 @@ In networking, ports are virtual endpoints used to identify specific services or
 
 ### 1.Well-Known Ports (Class A Ports):
 
-Range: 0 to 1023.
+# Range: 0 to 1023.
 
 Explanation: Well-known ports are reserved for standard services and protocols recognized by the Internet Assigned Numbers Authority (IANA). They are commonly used for services such as HTTP (port 80), HTTPS (port 443), FTP (port 21), SSH (port 22), and SMTP (port 25). Access to these ports often requires administrative privileges.
 
